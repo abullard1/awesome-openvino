@@ -116,6 +116,8 @@ MANIPULATION PROGRAM)
 * [Whisper OpenVINO](https://github.com/zhuzilin/whisper-openvino)
 * [Sangeet Guru](https://github.com/TABREZ-96/Sangeet_Guru) - A music generation app where users input a music style description to get custom audio tracks.
   
+* [Quoth](https://github.com/abullard1/Quoth) - Offline push-to-talk dictation for Linux on Wayland. Runs the whisper.cpp speech encoder on Intel NPUs through OpenVINO, with the CPU decoding.
+
 ### OpenVINO API extentions
 * [OpenVINO™ C# API](https://github.com/guojin-yan/OpenVINO-CSharp-API) 
 * [OpenVINO Java API](https://github.com/Hmm466/OpenVINO-Java-API)
